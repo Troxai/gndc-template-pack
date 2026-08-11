@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <circle cx="200" cy="200" r="184" fill="#fff" opacity=".96"/>
+  <circle cx="200" cy="200" r="165" fill="#b30008"/>
+  <text x="200" y="218" text-anchor="middle" fill="#fff" font-family="Arial" font-size="76" font-weight="900">LOGO</text>
+</svg>

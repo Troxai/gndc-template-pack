@@ -1,0 +1,24 @@
+{
+  "name": "gndc-template-pack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clone-ready Remotion templates for a 4:5 news image and a 9:16 news reel",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "render:image": "remotion still src/index.ts GndcImage out/sample-image.png --props=examples/image.json",
+    "render:reel": "remotion render src/index.ts GndcReel out/sample-reel.mp4 --props=examples/reel.json",
+    "verify": "npm run typecheck && npm run render:image && npm run render:reel"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.508",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.508"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.10",
+    "@types/react-dom": "19.1.7",
+    "typescript": "5.9.2"
+  }
+}

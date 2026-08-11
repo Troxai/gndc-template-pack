@@ -1,0 +1,45 @@
+{
+  "logo": "assets/logo-placeholder.svg",
+  "brand": "KÊNH CỦA BẠN",
+  "brandColor": "#c9232c",
+  "source": "Nguồn: dữ liệu mẫu — hãy thay bằng nguồn thật",
+  "intro": {
+    "eyebrow": "TIN NỔI BẬT",
+    "title": "MỘT TIÊU ĐỀ\nTHU HÚT VÀ ĐÚNG SỰ THẬT",
+    "subtitle": "Một câu hook ngắn để giữ người xem",
+    "image": "assets/sample-cover.svg",
+    "durationSec": 4
+  },
+  "scenes": [
+    {
+      "label": "DỮ KIỆN 01",
+      "title": "Con số quan trọng nhất",
+      "value": "1.234",
+      "body": "Giải thích ý nghĩa của con số bằng một câu ngắn, có nguồn.",
+      "image": "assets/sample-cover.svg",
+      "durationSec": 4
+    },
+    {
+      "label": "DỮ KIỆN 02",
+      "title": "Thông tin bổ sung",
+      "value": "56%",
+      "body": "Đưa dữ kiện thứ hai để câu chuyện có đủ bối cảnh.",
+      "image": "assets/sample-cover.svg",
+      "durationSec": 4
+    },
+    {
+      "label": "GÓC NHÌN",
+      "title": "Điều người xem cần lưu ý",
+      "body": "Nhận định phải dựa trên dữ kiện. Không biến suy luận thành sự thật.",
+      "image": "assets/sample-cover.svg",
+      "durationSec": 4,
+      "opinion": true
+    }
+  ],
+  "outro": {
+    "title": "Ý KIẾN CỦA BẠN?",
+    "question": "Bạn đánh giá câu chuyện này như thế nào?",
+    "image": "assets/sample-cover.svg",
+    "durationSec": 3
+  }
+}
